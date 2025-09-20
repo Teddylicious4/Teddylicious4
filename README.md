@@ -1,8 +1,8 @@
 # Hi there 👋 I'm Edgar Agustin Ted D. Jucom  
 
-### Versatile Professional | AI & Automation Enthusiast | Technical Writer  
+### Versatile Professional | AI Machine Learning Engineer | AI Prompt Writing Engineer | Professional Writer  
 
-I’m a multi-skilled professional with experience spanning **AI Automation**, **Legal Writing**, **Content Strategy**, and **Technical Documentation**. I specialize in turning complex information into actionable content and building streamlined workflows using AI tools.  
+I’m a multi-skilled professional with experience spanning **AI Intigrated Automation**, **Professional Writing**, **Content Strategy**, and **Technical Documentation**. I specialize in turning complex information into actionable content and building streamlined workflows using AI tools.  
 
 ---
 
